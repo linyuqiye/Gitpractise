@@ -29,3 +29,5 @@ python main.py
 - 分支：`git checkout -b`、`git merge`、`git branch -d`
 - 撤销：`git restore`、`git restore --staged`、`git reset --soft`、`git reset --hard`、`git revert`、`git reflog`
 - 暂存：`git stash`、`git stash pop`
+
+> 分支练习：这一行在 feat-doc 分支上添加。
